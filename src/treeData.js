@@ -1,0 +1,283 @@
+export const sampleData = [
+  {
+    id: 'cat-1',
+    name: 'Aerospace Parts',
+    type: 'category',
+    quantity: 0,
+    rate: 0,
+    children: [
+      {
+        id: 'sub1-1',
+        name: 'Structural',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-1',
+            name: 'Support strut for seat mounting',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1234',
+                name: 'Aerospace parts flying',
+                type: 'item',
+                itemCode: 'ITEM-1234',
+                description: 'Support strut for seat mounting',
+                quantity: 20,
+                rate: 40,
+              },
+              {
+                id: 'item-1235',
+                name: 'Aerospace parts flying',
+                type: 'item',
+                itemCode: 'ITEM-1235',
+                description: 'Support strut for seat mounting',
+                quantity: 10,
+                rate: 20,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-2',
+        name: 'Brackets',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-2',
+            name: 'Support strut for seat mounting',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1236',
+                name: 'Aerospace parts flying',
+                type: 'item',
+                itemCode: 'ITEM-1236',
+                description: 'Titanium mounting bracket',
+                quantity: 30,
+                rate: 10,
+              },
+              {
+                id: 'item-1237',
+                name: 'Aerospace parts flying',
+                type: 'item',
+                itemCode: 'ITEM-1237',
+                description: 'Titanium mounting bracket',
+                quantity: 40,
+                rate: 70,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-3',
+        name: 'Rods',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-3',
+            name: 'Titanium pushrod threaded both ends',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1238',
+                name: 'Titanium pushrod threaded',
+                type: 'item',
+                itemCode: 'ITEM-1238',
+                quantity: 35,
+                rate: 125,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-4',
+        name: 'Clips',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-4',
+            name: 'Cable support P-clip',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1239',
+                name: 'Cable support P-clip',
+                type: 'item',
+                itemCode: 'ITEM-1239',
+                quantity: 300,
+                rate: 4.5,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-5',
+        name: 'Plates',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-5',
+            name: 'Reinforcement plate drilled',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1240',
+                name: 'Reinforcement plate drilled',
+                type: 'item',
+                itemCode: 'ITEM-1240',
+                quantity: 30,
+                rate: 95,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-6',
+        name: 'Lugs',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-6',
+            name: 'Clevis lug forged',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1241',
+                name: 'Clevis lug forged',
+                type: 'item',
+                itemCode: 'ITEM-1241',
+                quantity: 40,
+                rate: 85,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-7',
+        name: 'Channels',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-7',
+            name: 'Structural channel section',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1242',
+                name: 'Structural channel section',
+                type: 'item',
+                itemCode: 'ITEM-1242',
+                quantity: 20,
+                rate: 165,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sub1-8',
+        name: 'Terminals',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-8',
+            name: 'Electrical bus bar terminal',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-1243',
+                name: 'Electrical bus bar terminal',
+                type: 'item',
+                itemCode: 'ITEM-1243',
+                quantity: 80,
+                rate: 28,
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'cat-2',
+    name: 'Precision Components',
+    type: 'category',
+    quantity: 0,
+    rate: 0,
+    children: [
+      {
+        id: 'sub1-9',
+        name: 'Fasteners',
+        type: 'subcategory1',
+        quantity: 0,
+        rate: 0,
+        children: [
+          {
+            id: 'sub2-9',
+            name: 'Titanium aerospace bolt',
+            type: 'subcategory2',
+            quantity: 0,
+            rate: 0,
+            children: [
+              {
+                id: 'item-2122',
+                name: 'Titanium aerospace bolt',
+                type: 'item',
+                itemCode: 'ITEM-2122',
+                quantity: 30,
+                rate: 50,
+              },
+              {
+                id: 'item-2123',
+                name: 'Titanium aerospace bolt',
+                type: 'item',
+                itemCode: 'ITEM-2123',
+                quantity: 40,
+                rate: 21,
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+];
+

@@ -1,23 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import UploadPage from "./pages/UploadPage/UploadPage.tsx";
+import TablePage from "./pages/TablePage/TablePage.tsx";
+import { BrowserRouter, Route } from "react-router";
+import { Routes } from "react-router";
+import TreeTable from "./pages/TreeTable/TreeTable.tsx";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<UploadPage />} />
+          <Route path="/table" element={<TablePage />} />
+          <Route path="/tree-table" element={<TreeTable />} />
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }

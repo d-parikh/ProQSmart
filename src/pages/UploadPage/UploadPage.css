@@ -1,0 +1,45 @@
+.containerStyle {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+.cardStyle {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.titleStyle {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.subtitleStyle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.uploadBtn {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.hintStyle {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #94a3b8;
+}
